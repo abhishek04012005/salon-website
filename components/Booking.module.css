@@ -1,0 +1,152 @@
+.bookingSection {
+  padding: 120px 60px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sectionEyebrow {
+  font-size: 10px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sectionEyebrow::before {
+  content: '';
+  width: 30px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.sectionTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--dark);
+  margin-bottom: 24px;
+}
+
+.sectionTitle em {
+  font-style: italic;
+  color: var(--gold-dark);
+}
+
+.bookingForm {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  text-align: left;
+}
+
+.formGroup label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(201, 169, 110, 0.3);
+  padding: 12px 0;
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  color: var(--dark);
+  font-weight: 300;
+  outline: none;
+  transition: border-color 0.3s;
+  cursor: none;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  border-color: var(--gold);
+}
+
+.formGroup textarea {
+  resize: none;
+  height: 80px;
+}
+
+.formGroup select {
+  appearance: none;
+}
+
+.formGroup.full {
+  grid-column: 1 / -1;
+}
+
+.bookingSubmit {
+  grid-column: 1 / -1;
+  background: var(--dark);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 20px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  cursor: none;
+  transition: all 0.4s;
+  margin-top: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bookingSubmit::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s;
+}
+
+.bookingSubmit:hover::before {
+  transform: scaleX(1);
+}
+
+.bookingSubmit:hover {
+  color: var(--dark);
+}
+
+.bookingSubmit span {
+  position: relative;
+  z-index: 1;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s, transform 0.8s;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .bookingSection {
+    padding: 80px 30px;
+  }
+
+  .bookingForm {
+    grid-template-columns: 1fr;
+  }
+}

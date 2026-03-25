@@ -1,0 +1,185 @@
+{
+  "salon": {
+    "name": "LUMIÈRE",
+    "tagline": "Luxury Salon",
+    "established": 2014,
+    "description": "An elevated sanctuary where beauty is treated as a fine art. We believe every client deserves a transformative, deeply personal experience.",
+    "phone": "+91 777 123 4567",
+    "email": "hello@lumiere.in",
+    "location": "Bhopal, MP",
+    "hours": "Mon–Sat: 10am–8pm"
+  },
+  "hero": {
+    "eyebrow": "Est. 2014 · Luxury Hair & Beauty",
+    "title": "Where Beauty",
+    "titleEmphasis": "Becomes Art",
+    "subtitle": "An elevated sanctuary where master stylists craft bespoke experiences, transforming your vision into luminous reality.",
+    "cta": "Reserve Your Visit",
+    "secondaryCta": "Explore Services"
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "Crafting Beauty",
+    "titleEmphasis": "Since 2014",
+    "description1": "Lumière was born from a singular passion — to create a space where beauty is treated as a fine art. We believe every client deserves a transformative, deeply personal experience.",
+    "description2": "Our master stylists bring decades of international training, combining technical precision with artistic intuition to craft looks that are uniquely, beautifully yours.",
+    "statNumber": "12",
+    "statLabel": "Years of Excellence",
+    "features": [
+      { "icon": "✦", "label": "Master Stylists" },
+      { "icon": "✦", "label": "Organic Products" },
+      { "icon": "✦", "label": "Private Suites" },
+      { "icon": "✦", "label": "Bridal Services" },
+      { "icon": "✦", "label": "Color Specialists" },
+      { "icon": "✦", "label": "Kids Welcome" }
+    ]
+  },
+  "marqueeItems": [
+    "Hair Coloring",
+    "Precision Cuts",
+    "Keratin Treatment",
+    "Bridal Styling",
+    "Balayage",
+    "Nail Art",
+    "Skin Care"
+  ],
+  "services": [
+    {
+      "id": 1,
+      "icon": "✂️",
+      "name": "Precision Cuts",
+      "description": "Custom cuts sculpted to your bone structure, lifestyle, and personality. Every strand intentional.",
+      "price": "₹1,500",
+      "priceLabel": "onwards"
+    },
+    {
+      "id": 2,
+      "icon": "🎨",
+      "name": "Color Artistry",
+      "description": "Balayage, ombré, highlights, and full-color transformations by our color specialists.",
+      "price": "₹3,000",
+      "priceLabel": "onwards"
+    },
+    {
+      "id": 3,
+      "icon": "💆",
+      "name": "Hair Treatments",
+      "description": "Keratin, deep conditioning, scalp therapy, and bond-building treatments for luminous hair.",
+      "price": "₹2,500",
+      "priceLabel": "onwards"
+    },
+    {
+      "id": 4,
+      "icon": "💍",
+      "name": "Bridal Package",
+      "description": "Comprehensive bridal beauty packages including trial sessions for your most important day.",
+      "price": "₹8,000",
+      "priceLabel": "onwards"
+    },
+    {
+      "id": 5,
+      "icon": "💅",
+      "name": "Nail Studio",
+      "description": "Gel, acrylic, nail art, and manicure-pedicure services by certified nail technicians.",
+      "price": "₹800",
+      "priceLabel": "onwards"
+    },
+    {
+      "id": 6,
+      "icon": "✨",
+      "name": "Skin & Facial",
+      "description": "Personalized facials, clean-ups, and advanced skin treatments for radiant skin.",
+      "price": "₹1,200",
+      "priceLabel": "onwards"
+    }
+  ],
+  "process": {
+    "title": "Your",
+    "titleEmphasis": "Journey",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Consultation",
+        "description": "We begin with a thorough consultation to understand your vision, hair history, and lifestyle."
+      },
+      {
+        "number": 2,
+        "title": "Design",
+        "description": "Our stylists craft a bespoke plan tailored to your unique features and preferences."
+      },
+      {
+        "number": 3,
+        "title": "Transform",
+        "description": "Experience the artistry as we execute your transformation with precision and care."
+      },
+      {
+        "number": 4,
+        "title": "Reveal",
+        "description": "Witness your new look, complete with styling tips and personalized product guidance."
+      }
+    ]
+  },
+  "gallery": [
+    { "label": "Balayage Color", "tag": "BALAYAGE" },
+    { "label": "Vivid Fantasy Color", "tag": "VIVID COLOR" },
+    { "label": "Bridal Updo", "tag": "BRIDAL" },
+    { "label": "Keratin Smooth", "tag": "KERATIN" },
+    { "label": "Rose Highlights", "tag": "HIGHLIGHTS" }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "text": "The most incredible hair experience of my life. My stylist understood exactly what I wanted even before I finished explaining. Breathtaking result.",
+      "author": "Priya Sharma",
+      "title": "Loyal Client · 3 Years",
+      "avatar": "P",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "text": "I came in for my wedding hair trial and left in tears of joy. The team is so talented and the ambiance makes you feel like royalty from the moment you step in.",
+      "author": "Anika Gupta",
+      "title": "Bride · June 2024",
+      "avatar": "A",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "text": "My balayage looks like it was painted by a Renaissance artist. The color is so natural and dimensional — I've never received so many compliments!",
+      "author": "Riya Mehta",
+      "title": "Regular Client",
+      "avatar": "R",
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "text": "The keratin treatment completely transformed my hair. After years of frizz, I finally have the silky, manageable hair I always dreamed of. Worth every rupee!",
+      "author": "Sunita Joshi",
+      "title": "New Client",
+      "avatar": "S",
+      "rating": 5
+    }
+  ],
+  "bookingServices": [
+    "Precision Cut",
+    "Hair Coloring / Balayage",
+    "Keratin Treatment",
+    "Bridal Package",
+    "Nail Studio",
+    "Skin & Facial"
+  ],
+  "footer": {
+    "description": "An elevated sanctuary of beauty, where artistry meets luxury. Your transformation begins the moment you walk through our doors.",
+    "sections": {
+      "services": ["Hair Cuts", "Coloring", "Treatments", "Bridal", "Nail Studio"],
+      "salon": ["Our Story", "Our Process", "Portfolio", "Book Now"],
+      "contact": ["Bhopal, MP", "+91 777 123 4567", "hello@lumiere.in", "Mon–Sat: 10am–8pm"]
+    },
+    "copyright": "© 2026 Lumière Salon. All rights reserved.",
+    "social": [
+      { "name": "Instagram", "label": "IG" },
+      { "name": "Facebook", "label": "FB" },
+      { "name": "Pinterest", "label": "PT" }
+    ]
+  }
+}

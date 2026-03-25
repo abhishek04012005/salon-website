@@ -1,0 +1,170 @@
+.testimonials {
+  background: linear-gradient(135deg, #1a1410, #2e2418);
+  padding: 120px 60px;
+  overflow: hidden;
+  position: relative;
+}
+
+.testimonials::before {
+  content: '"';
+  position: absolute;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 400px;
+  color: rgba(201, 169, 110, 0.04);
+  top: -60px;
+  left: 40px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.testimonialsHeader {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.testimonialsHeader .sectionTitle {
+  color: var(--cream);
+}
+
+.sectionEyebrow {
+  font-size: 10px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sectionEyebrow::before {
+  content: '';
+  width: 30px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.sectionTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--dark);
+  margin-bottom: 24px;
+}
+
+.sectionTitle em {
+  font-style: italic;
+  color: var(--gold-dark);
+}
+
+.testimonialsTrack {
+  display: flex;
+  gap: 32px;
+  animation: testimonialsScroll 30s linear infinite;
+  width: max-content;
+}
+
+.testimonialsTrack:hover {
+  animation-play-state: paused;
+}
+
+@keyframes testimonialsScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.testimonialCard {
+  width: 380px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 169, 110, 0.12);
+  padding: 44px 40px;
+}
+
+.testimonialCard::before {
+  content: '"';
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 60px;
+  color: var(--gold);
+  line-height: 0.7;
+  display: block;
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+
+.stars {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.testimonialText {
+  font-size: 18px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 300;
+  margin-bottom: 32px;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+}
+
+.testimonialAuthor {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.authorAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  color: var(--dark);
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.authorName {
+  font-size: 13px;
+  color: var(--gold-light);
+  letter-spacing: 1px;
+  margin-bottom: 3px;
+}
+
+.authorTitle {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.3);
+  letter-spacing: 2px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s, transform 0.8s;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .testimonials {
+    padding: 80px 30px;
+  }
+
+  .testimonials::before {
+    font-size: 200px;
+    top: 20px;
+    left: 10px;
+  }
+}
